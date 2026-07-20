@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+dist/
+.env
+ecosystem.config.mjs
+text.txt
