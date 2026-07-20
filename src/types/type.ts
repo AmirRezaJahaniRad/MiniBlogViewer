@@ -18,6 +18,7 @@ export type CommentsResponse = {
   skip: number;
   limit: number;
 };
+
 // --------------------------------------------
 export type User = {
   id: number;
